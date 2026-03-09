@@ -1,0 +1,36 @@
+[33mcommit 504aeb15e229cc14a1f9b254913e2906a159e14b[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mui[m[33m)[m
+Merge: 49ec375 b3b418a
+Author: ky <shiakahyee@gmail.com>
+Date:   Mon Mar 9 16:27:47 2026 +0800
+
+    Merge branch 'master' into ui
+
+[33mcommit b3b418ab9223b27b741f8d1091645e4e297085ae[m[33m ([m[1;32mmaster[m[33m)[m
+Author: ky <shiakahyee@gmail.com>
+Date:   Mon Mar 9 16:27:27 2026 +0800
+
+    adding features2 empty page into master
+
+[33mcommit 49ec375a75f690375945cf425a57f2b144d15b33[m
+Author: ky <shiakahyee@gmail.com>
+Date:   Mon Mar 9 16:25:30 2026 +0800
+
+    adding features page to ui branch
+
+[33mcommit a7f1e79ec3cd9bd819817d78c7718b71a2db0d7f[m[33m ([m[1;31morigin/main[m[33m, [m[1;32msponsor[m[33m)[m
+Author: ky <shiakahyee@gmail.com>
+Date:   Mon Mar 9 15:54:50 2026 +0800
+
+    Update homepage.html
+
+[33mcommit e4bb3f00156dd6c9a680127b08f9984681d31608[m
+Author: ky <shiakahyee@gmail.com>
+Date:   Mon Mar 9 15:47:50 2026 +0800
+
+    first commit
+
+[33mcommit 588a76e8297453e30298652ef683f262b6aa4533[m
+Author: ky <shiakahyee@gmail.com>
+Date:   Mon Mar 9 15:45:08 2026 +0800
+
+    first commit
